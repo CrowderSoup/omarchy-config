@@ -1,0 +1,10 @@
+{
+  "tooltip.off": "Home VPN off (right-click: all traffic)",
+  "tooltip.busy": "Home VPN: working…",
+  "tooltip.home": "Home VPN on",
+  "tooltip.full": "Home VPN on, all traffic",
+  "notify.title": "Home VPN",
+  "notify.at-home": "You're already on the home network, so the VPN stays off.",
+  "notify.no-answer": "The house didn't answer, so I turned the VPN back off. Check the Wi-Fi, then try again.",
+  "notify.failed": "Couldn't change the VPN. Try: nmcli con up home"
+}

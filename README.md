@@ -49,6 +49,7 @@ back to macOS) without dragging Hyprland config with it.
         ├── hypr/           # bindings.lua, input.lua overrides
         ├── screensaver/    # xdg-terminal-exec shim: screensaver runs in Foot
         ├── projects-refresh/ # weekly Claude refresh of the Obsidian project notes (user timer)
+        ├── home-vpn/       # bar widget: toggles the home WireGuard VPN
         ├── grok-usage/     # Grok chip in the Omarchy agents panel (user timer + path unit)
         └── xdg-terminal/   # xdg-terminals.list -> WezTerm
 ```
@@ -82,6 +83,12 @@ that, rather than duplicating it:
   local token stats into the Omarchy agents panel, next to Claude. Omarchy
   only runs collectors it ships, so this stays a user script plus a 15-minute
   timer, and a path unit that refreshes it when the panel refreshes Claude.
+- **Home VPN** — a bar widget that turns the home WireGuard VPN on and off
+  (right-click sends all traffic through it). It stays off at home and backs
+  out if the house doesn't answer. It needs NetworkManager WireGuard profiles
+  named `home` and `home-full`, which hold keys and so aren't in this repo.
+  After stowing, run
+  `omarchy bar put crowdersoup.vpn --before omarchy.network` once.
 
 Runtime versions (`mise use --global ...`) aren't managed by this repo on
 purpose — that's live, per-machine state, not really a "dotfile."

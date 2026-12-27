@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "crowdersoup.vpn",
+  "name": "Home VPN",
+  "version": "1.0.0",
+  "author": "crowdersoup",
+  "description": "Turns the home WireGuard VPN on and off from the bar",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": { "displayName": "Home VPN", "description": "Turns the home WireGuard VPN on and off", "category": "Network", "allowMultiple": false, "defaultSection": "right" }
+}

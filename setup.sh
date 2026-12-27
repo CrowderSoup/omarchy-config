@@ -48,7 +48,8 @@ stow_layer() {
         # absolute link into this repo, which stow refuses to adopt)
         echo "  -> removing old symlink $dest (was -> $(readlink "$dest"))"
         rm "$dest"
-      elif [[ -e "$dest" && ! -L "$dest" ]]; then
+      elif [[ -e "$dest" && ! -L "$dest" && ! "$dest" -ef "$filepath" ]]; then
+        # (-ef: already this repo's file, reached through a folded parent directory)
         # Real file already there (e.g. Omarchy's shipped default) -- keep it, just move it aside
         backup="$dest.bak.$(date +%s)"
         echo "  -> backing up existing $dest -> $backup"
